@@ -1,0 +1,338 @@
+[
+  {
+    "image": "images/production_id_3687560 (2160p)_frame_000040.jpg",
+    "label": "labels/production_id_3687560 (2160p)_frame_000040.txt",
+    "frame_index": 40,
+    "uncertainty_score": 4.122160911560059,
+    "source_video": "production_id_3687560 (2160p)"
+  },
+  {
+    "image": "images/production_id_3687560 (2160p)_frame_000020.jpg",
+    "label": "labels/production_id_3687560 (2160p)_frame_000020.txt",
+    "frame_index": 20,
+    "uncertainty_score": 4.027373790740967,
+    "source_video": "production_id_3687560 (2160p)"
+  },
+  {
+    "image": "images/production_id_3687560 (2160p)_frame_000045.jpg",
+    "label": "labels/production_id_3687560 (2160p)_frame_000045.txt",
+    "frame_index": 45,
+    "uncertainty_score": 3.996821641921997,
+    "source_video": "production_id_3687560 (2160p)"
+  },
+  {
+    "image": "images/production_id_3687560 (2160p)_frame_000050.jpg",
+    "label": "labels/production_id_3687560 (2160p)_frame_000050.txt",
+    "frame_index": 50,
+    "uncertainty_score": 3.9167988300323486,
+    "source_video": "production_id_3687560 (2160p)"
+  },
+  {
+    "image": "images/production_id_3687560 (2160p)_frame_000060.jpg",
+    "label": "labels/production_id_3687560 (2160p)_frame_000060.txt",
+    "frame_index": 60,
+    "uncertainty_score": 3.9167866706848145,
+    "source_video": "production_id_3687560 (2160p)"
+  },
+  {
+    "image": "images/production_id_3687560 (2160p)_frame_000035.jpg",
+    "label": "labels/production_id_3687560 (2160p)_frame_000035.txt",
+    "frame_index": 35,
+    "uncertainty_score": 3.9115047454833984,
+    "source_video": "production_id_3687560 (2160p)"
+  },
+  {
+    "image": "images/production_id_3687560 (2160p)_frame_000095.jpg",
+    "label": "labels/production_id_3687560 (2160p)_frame_000095.txt",
+    "frame_index": 95,
+    "uncertainty_score": 3.8787927627563477,
+    "source_video": "production_id_3687560 (2160p)"
+  },
+  {
+    "image": "images/production_id_3687560 (2160p)_frame_000000.jpg",
+    "label": "labels/production_id_3687560 (2160p)_frame_000000.txt",
+    "frame_index": 0,
+    "uncertainty_score": 3.8723883628845215,
+    "source_video": "production_id_3687560 (2160p)"
+  },
+  {
+    "image": "images/production_id_3687560 (2160p)_frame_000090.jpg",
+    "label": "labels/production_id_3687560 (2160p)_frame_000090.txt",
+    "frame_index": 90,
+    "uncertainty_score": 3.86423397064209,
+    "source_video": "production_id_3687560 (2160p)"
+  },
+  {
+    "image": "images/production_id_3687560 (2160p)_frame_000065.jpg",
+    "label": "labels/production_id_3687560 (2160p)_frame_000065.txt",
+    "frame_index": 65,
+    "uncertainty_score": 3.860767126083374,
+    "source_video": "production_id_3687560 (2160p)"
+  },
+  {
+    "image": "images/production_id_3687560 (2160p)_frame_000070.jpg",
+    "label": "labels/production_id_3687560 (2160p)_frame_000070.txt",
+    "frame_index": 70,
+    "uncertainty_score": 3.84948468208313,
+    "source_video": "production_id_3687560 (2160p)"
+  },
+  {
+    "image": "images/production_id_3687560 (2160p)_frame_000030.jpg",
+    "label": "labels/production_id_3687560 (2160p)_frame_000030.txt",
+    "frame_index": 30,
+    "uncertainty_score": 3.7802631855010986,
+    "source_video": "production_id_3687560 (2160p)"
+  },
+  {
+    "image": "images/production_id_3687560 (2160p)_frame_000055.jpg",
+    "label": "labels/production_id_3687560 (2160p)_frame_000055.txt",
+    "frame_index": 55,
+    "uncertainty_score": 3.7796690464019775,
+    "source_video": "production_id_3687560 (2160p)"
+  },
+  {
+    "image": "images/production_id_3687560 (2160p)_frame_000015.jpg",
+    "label": "labels/production_id_3687560 (2160p)_frame_000015.txt",
+    "frame_index": 15,
+    "uncertainty_score": 3.768073797225952,
+    "source_video": "production_id_3687560 (2160p)"
+  },
+  {
+    "image": "images/production_id_3687560 (2160p)_frame_000150.jpg",
+    "label": "labels/production_id_3687560 (2160p)_frame_000150.txt",
+    "frame_index": 150,
+    "uncertainty_score": 3.7520344257354736,
+    "source_video": "production_id_3687560 (2160p)"
+  },
+  {
+    "image": "images/production_id_3687560 (2160p)_frame_000010.jpg",
+    "label": "labels/production_id_3687560 (2160p)_frame_000010.txt",
+    "frame_index": 10,
+    "uncertainty_score": 3.751675844192505,
+    "source_video": "production_id_3687560 (2160p)"
+  },
+  {
+    "image": "images/production_id_3687560 (2160p)_frame_000005.jpg",
+    "label": "labels/production_id_3687560 (2160p)_frame_000005.txt",
+    "frame_index": 5,
+    "uncertainty_score": 3.711026191711426,
+    "source_video": "production_id_3687560 (2160p)"
+  },
+  {
+    "image": "images/production_id_3687560 (2160p)_frame_000105.jpg",
+    "label": "labels/production_id_3687560 (2160p)_frame_000105.txt",
+    "frame_index": 105,
+    "uncertainty_score": 3.6597952842712402,
+    "source_video": "production_id_3687560 (2160p)"
+  },
+  {
+    "image": "images/production_id_3687560 (2160p)_frame_000100.jpg",
+    "label": "labels/production_id_3687560 (2160p)_frame_000100.txt",
+    "frame_index": 100,
+    "uncertainty_score": 3.6440823078155518,
+    "source_video": "production_id_3687560 (2160p)"
+  },
+  {
+    "image": "images/production_id_3687560 (2160p)_frame_000085.jpg",
+    "label": "labels/production_id_3687560 (2160p)_frame_000085.txt",
+    "frame_index": 85,
+    "uncertainty_score": 3.6155338287353516,
+    "source_video": "production_id_3687560 (2160p)"
+  },
+  {
+    "image": "images/production_id_3687560 (2160p)_frame_000080.jpg",
+    "label": "labels/production_id_3687560 (2160p)_frame_000080.txt",
+    "frame_index": 80,
+    "uncertainty_score": 3.574159860610962,
+    "source_video": "production_id_3687560 (2160p)"
+  },
+  {
+    "image": "images/production_id_3687560 (2160p)_frame_000180.jpg",
+    "label": "labels/production_id_3687560 (2160p)_frame_000180.txt",
+    "frame_index": 180,
+    "uncertainty_score": 3.564923048019409,
+    "source_video": "production_id_3687560 (2160p)"
+  },
+  {
+    "image": "images/production_id_3687560 (2160p)_frame_000130.jpg",
+    "label": "labels/production_id_3687560 (2160p)_frame_000130.txt",
+    "frame_index": 130,
+    "uncertainty_score": 3.5609068870544434,
+    "source_video": "production_id_3687560 (2160p)"
+  },
+  {
+    "image": "images/production_id_3687560 (2160p)_frame_000025.jpg",
+    "label": "labels/production_id_3687560 (2160p)_frame_000025.txt",
+    "frame_index": 25,
+    "uncertainty_score": 3.5568149089813232,
+    "source_video": "production_id_3687560 (2160p)"
+  },
+  {
+    "image": "images/production_id_3687560 (2160p)_frame_000160.jpg",
+    "label": "labels/production_id_3687560 (2160p)_frame_000160.txt",
+    "frame_index": 160,
+    "uncertainty_score": 3.5010504722595215,
+    "source_video": "production_id_3687560 (2160p)"
+  },
+  {
+    "image": "images/production_id_3687560 (2160p)_frame_000145.jpg",
+    "label": "labels/production_id_3687560 (2160p)_frame_000145.txt",
+    "frame_index": 145,
+    "uncertainty_score": 3.4845211505889893,
+    "source_video": "production_id_3687560 (2160p)"
+  },
+  {
+    "image": "images/production_id_3687560 (2160p)_frame_000135.jpg",
+    "label": "labels/production_id_3687560 (2160p)_frame_000135.txt",
+    "frame_index": 135,
+    "uncertainty_score": 3.4697375297546387,
+    "source_video": "production_id_3687560 (2160p)"
+  },
+  {
+    "image": "images/production_id_3687560 (2160p)_frame_000175.jpg",
+    "label": "labels/production_id_3687560 (2160p)_frame_000175.txt",
+    "frame_index": 175,
+    "uncertainty_score": 3.4165000915527344,
+    "source_video": "production_id_3687560 (2160p)"
+  },
+  {
+    "image": "images/production_id_3687560 (2160p)_frame_000110.jpg",
+    "label": "labels/production_id_3687560 (2160p)_frame_000110.txt",
+    "frame_index": 110,
+    "uncertainty_score": 3.413921594619751,
+    "source_video": "production_id_3687560 (2160p)"
+  },
+  {
+    "image": "images/production_id_3687560 (2160p)_frame_000155.jpg",
+    "label": "labels/production_id_3687560 (2160p)_frame_000155.txt",
+    "frame_index": 155,
+    "uncertainty_score": 3.3920116424560547,
+    "source_video": "production_id_3687560 (2160p)"
+  },
+  {
+    "image": "images/production_id_3687560 (2160p)_frame_000140.jpg",
+    "label": "labels/production_id_3687560 (2160p)_frame_000140.txt",
+    "frame_index": 140,
+    "uncertainty_score": 3.3544199466705322,
+    "source_video": "production_id_3687560 (2160p)"
+  },
+  {
+    "image": "images/production_id_3687560 (2160p)_frame_000170.jpg",
+    "label": "labels/production_id_3687560 (2160p)_frame_000170.txt",
+    "frame_index": 170,
+    "uncertainty_score": 3.3135859966278076,
+    "source_video": "production_id_3687560 (2160p)"
+  },
+  {
+    "image": "images/production_id_3687560 (2160p)_frame_000125.jpg",
+    "label": "labels/production_id_3687560 (2160p)_frame_000125.txt",
+    "frame_index": 125,
+    "uncertainty_score": 3.254709005355835,
+    "source_video": "production_id_3687560 (2160p)"
+  },
+  {
+    "image": "images/production_id_3687560 (2160p)_frame_000190.jpg",
+    "label": "labels/production_id_3687560 (2160p)_frame_000190.txt",
+    "frame_index": 190,
+    "uncertainty_score": 3.219689130783081,
+    "source_video": "production_id_3687560 (2160p)"
+  },
+  {
+    "image": "images/production_id_3687560 (2160p)_frame_000185.jpg",
+    "label": "labels/production_id_3687560 (2160p)_frame_000185.txt",
+    "frame_index": 185,
+    "uncertainty_score": 3.2167038917541504,
+    "source_video": "production_id_3687560 (2160p)"
+  },
+  {
+    "image": "images/production_id_3687560 (2160p)_frame_000120.jpg",
+    "label": "labels/production_id_3687560 (2160p)_frame_000120.txt",
+    "frame_index": 120,
+    "uncertainty_score": 3.2124786376953125,
+    "source_video": "production_id_3687560 (2160p)"
+  },
+  {
+    "image": "images/production_id_3687560 (2160p)_frame_000115.jpg",
+    "label": "labels/production_id_3687560 (2160p)_frame_000115.txt",
+    "frame_index": 115,
+    "uncertainty_score": 3.2030704021453857,
+    "source_video": "production_id_3687560 (2160p)"
+  },
+  {
+    "image": "images/production_id_3687560 (2160p)_frame_000075.jpg",
+    "label": "labels/production_id_3687560 (2160p)_frame_000075.txt",
+    "frame_index": 75,
+    "uncertainty_score": 3.1616454124450684,
+    "source_video": "production_id_3687560 (2160p)"
+  },
+  {
+    "image": "images/production_id_3687560 (2160p)_frame_000165.jpg",
+    "label": "labels/production_id_3687560 (2160p)_frame_000165.txt",
+    "frame_index": 165,
+    "uncertainty_score": 3.077583074569702,
+    "source_video": "production_id_3687560 (2160p)"
+  },
+  {
+    "image": "images/production_id_3687560 (2160p)_frame_000195.jpg",
+    "label": "labels/production_id_3687560 (2160p)_frame_000195.txt",
+    "frame_index": 195,
+    "uncertainty_score": 2.999448299407959,
+    "source_video": "production_id_3687560 (2160p)"
+  },
+  {
+    "image": "images/production_id_3687560 (2160p)_frame_000200.jpg",
+    "label": "labels/production_id_3687560 (2160p)_frame_000200.txt",
+    "frame_index": 200,
+    "uncertainty_score": 2.9060912132263184,
+    "source_video": "production_id_3687560 (2160p)"
+  },
+  {
+    "image": "images/production_id_3687560 (2160p)_frame_000220.jpg",
+    "label": "labels/production_id_3687560 (2160p)_frame_000220.txt",
+    "frame_index": 220,
+    "uncertainty_score": 2.8938004970550537,
+    "source_video": "production_id_3687560 (2160p)"
+  },
+  {
+    "image": "images/production_id_3687560 (2160p)_frame_000210.jpg",
+    "label": "labels/production_id_3687560 (2160p)_frame_000210.txt",
+    "frame_index": 210,
+    "uncertainty_score": 2.8588459491729736,
+    "source_video": "production_id_3687560 (2160p)"
+  },
+  {
+    "image": "images/production_id_3687560 (2160p)_frame_000235.jpg",
+    "label": "labels/production_id_3687560 (2160p)_frame_000235.txt",
+    "frame_index": 235,
+    "uncertainty_score": 2.7104995250701904,
+    "source_video": "production_id_3687560 (2160p)"
+  },
+  {
+    "image": "images/production_id_3687560 (2160p)_frame_000225.jpg",
+    "label": "labels/production_id_3687560 (2160p)_frame_000225.txt",
+    "frame_index": 225,
+    "uncertainty_score": 2.6556968688964844,
+    "source_video": "production_id_3687560 (2160p)"
+  },
+  {
+    "image": "images/production_id_3687560 (2160p)_frame_000205.jpg",
+    "label": "labels/production_id_3687560 (2160p)_frame_000205.txt",
+    "frame_index": 205,
+    "uncertainty_score": 2.594216823577881,
+    "source_video": "production_id_3687560 (2160p)"
+  },
+  {
+    "image": "images/production_id_3687560 (2160p)_frame_000215.jpg",
+    "label": "labels/production_id_3687560 (2160p)_frame_000215.txt",
+    "frame_index": 215,
+    "uncertainty_score": 2.5327229499816895,
+    "source_video": "production_id_3687560 (2160p)"
+  },
+  {
+    "image": "images/production_id_3687560 (2160p)_frame_000230.jpg",
+    "label": "labels/production_id_3687560 (2160p)_frame_000230.txt",
+    "frame_index": 230,
+    "uncertainty_score": 2.4360196590423584,
+    "source_video": "production_id_3687560 (2160p)"
+  }
+]

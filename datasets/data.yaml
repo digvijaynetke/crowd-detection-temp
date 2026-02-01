@@ -1,0 +1,13 @@
+train: ../train/images
+val: ../valid/images
+test: ../test/images
+
+nc: 1
+names: ['people']
+
+roboflow:
+  workspace: crowd-ysknz
+  project: crowd-analysis
+  version: 1
+  license: CC BY 4.0
+  url: https://universe.roboflow.com/crowd-ysknz/crowd-analysis/dataset/1

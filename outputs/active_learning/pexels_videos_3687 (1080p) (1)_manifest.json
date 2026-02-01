@@ -1,0 +1,240 @@
+[
+  {
+    "image": "images/pexels_videos_3687 (1080p) (1)_frame_000075.jpg",
+    "label": "labels/pexels_videos_3687 (1080p) (1)_frame_000075.txt",
+    "frame_index": 75,
+    "uncertainty_score": 4.8174824714660645,
+    "source_video": "pexels_videos_3687 (1080p) (1)"
+  },
+  {
+    "image": "images/pexels_videos_3687 (1080p) (1)_frame_000090.jpg",
+    "label": "labels/pexels_videos_3687 (1080p) (1)_frame_000090.txt",
+    "frame_index": 90,
+    "uncertainty_score": 4.813689708709717,
+    "source_video": "pexels_videos_3687 (1080p) (1)"
+  },
+  {
+    "image": "images/pexels_videos_3687 (1080p) (1)_frame_000080.jpg",
+    "label": "labels/pexels_videos_3687 (1080p) (1)_frame_000080.txt",
+    "frame_index": 80,
+    "uncertainty_score": 4.806007385253906,
+    "source_video": "pexels_videos_3687 (1080p) (1)"
+  },
+  {
+    "image": "images/pexels_videos_3687 (1080p) (1)_frame_000000.jpg",
+    "label": "labels/pexels_videos_3687 (1080p) (1)_frame_000000.txt",
+    "frame_index": 0,
+    "uncertainty_score": 4.799654006958008,
+    "source_video": "pexels_videos_3687 (1080p) (1)"
+  },
+  {
+    "image": "images/pexels_videos_3687 (1080p) (1)_frame_000115.jpg",
+    "label": "labels/pexels_videos_3687 (1080p) (1)_frame_000115.txt",
+    "frame_index": 115,
+    "uncertainty_score": 4.786281108856201,
+    "source_video": "pexels_videos_3687 (1080p) (1)"
+  },
+  {
+    "image": "images/pexels_videos_3687 (1080p) (1)_frame_000100.jpg",
+    "label": "labels/pexels_videos_3687 (1080p) (1)_frame_000100.txt",
+    "frame_index": 100,
+    "uncertainty_score": 4.771809101104736,
+    "source_video": "pexels_videos_3687 (1080p) (1)"
+  },
+  {
+    "image": "images/pexels_videos_3687 (1080p) (1)_frame_000070.jpg",
+    "label": "labels/pexels_videos_3687 (1080p) (1)_frame_000070.txt",
+    "frame_index": 70,
+    "uncertainty_score": 4.764781475067139,
+    "source_video": "pexels_videos_3687 (1080p) (1)"
+  },
+  {
+    "image": "images/pexels_videos_3687 (1080p) (1)_frame_000105.jpg",
+    "label": "labels/pexels_videos_3687 (1080p) (1)_frame_000105.txt",
+    "frame_index": 105,
+    "uncertainty_score": 4.74827766418457,
+    "source_video": "pexels_videos_3687 (1080p) (1)"
+  },
+  {
+    "image": "images/pexels_videos_3687 (1080p) (1)_frame_000015.jpg",
+    "label": "labels/pexels_videos_3687 (1080p) (1)_frame_000015.txt",
+    "frame_index": 15,
+    "uncertainty_score": 4.746974468231201,
+    "source_video": "pexels_videos_3687 (1080p) (1)"
+  },
+  {
+    "image": "images/pexels_videos_3687 (1080p) (1)_frame_000110.jpg",
+    "label": "labels/pexels_videos_3687 (1080p) (1)_frame_000110.txt",
+    "frame_index": 110,
+    "uncertainty_score": 4.733525276184082,
+    "source_video": "pexels_videos_3687 (1080p) (1)"
+  },
+  {
+    "image": "images/pexels_videos_3687 (1080p) (1)_frame_000040.jpg",
+    "label": "labels/pexels_videos_3687 (1080p) (1)_frame_000040.txt",
+    "frame_index": 40,
+    "uncertainty_score": 4.726070880889893,
+    "source_video": "pexels_videos_3687 (1080p) (1)"
+  },
+  {
+    "image": "images/pexels_videos_3687 (1080p) (1)_frame_000140.jpg",
+    "label": "labels/pexels_videos_3687 (1080p) (1)_frame_000140.txt",
+    "frame_index": 140,
+    "uncertainty_score": 4.716869831085205,
+    "source_video": "pexels_videos_3687 (1080p) (1)"
+  },
+  {
+    "image": "images/pexels_videos_3687 (1080p) (1)_frame_000150.jpg",
+    "label": "labels/pexels_videos_3687 (1080p) (1)_frame_000150.txt",
+    "frame_index": 150,
+    "uncertainty_score": 4.708083152770996,
+    "source_video": "pexels_videos_3687 (1080p) (1)"
+  },
+  {
+    "image": "images/pexels_videos_3687 (1080p) (1)_frame_000130.jpg",
+    "label": "labels/pexels_videos_3687 (1080p) (1)_frame_000130.txt",
+    "frame_index": 130,
+    "uncertainty_score": 4.697026252746582,
+    "source_video": "pexels_videos_3687 (1080p) (1)"
+  },
+  {
+    "image": "images/pexels_videos_3687 (1080p) (1)_frame_000010.jpg",
+    "label": "labels/pexels_videos_3687 (1080p) (1)_frame_000010.txt",
+    "frame_index": 10,
+    "uncertainty_score": 4.682461738586426,
+    "source_video": "pexels_videos_3687 (1080p) (1)"
+  },
+  {
+    "image": "images/pexels_videos_3687 (1080p) (1)_frame_000155.jpg",
+    "label": "labels/pexels_videos_3687 (1080p) (1)_frame_000155.txt",
+    "frame_index": 155,
+    "uncertainty_score": 4.679982662200928,
+    "source_video": "pexels_videos_3687 (1080p) (1)"
+  },
+  {
+    "image": "images/pexels_videos_3687 (1080p) (1)_frame_000125.jpg",
+    "label": "labels/pexels_videos_3687 (1080p) (1)_frame_000125.txt",
+    "frame_index": 125,
+    "uncertainty_score": 4.665085315704346,
+    "source_video": "pexels_videos_3687 (1080p) (1)"
+  },
+  {
+    "image": "images/pexels_videos_3687 (1080p) (1)_frame_000095.jpg",
+    "label": "labels/pexels_videos_3687 (1080p) (1)_frame_000095.txt",
+    "frame_index": 95,
+    "uncertainty_score": 4.652446746826172,
+    "source_video": "pexels_videos_3687 (1080p) (1)"
+  },
+  {
+    "image": "images/pexels_videos_3687 (1080p) (1)_frame_000005.jpg",
+    "label": "labels/pexels_videos_3687 (1080p) (1)_frame_000005.txt",
+    "frame_index": 5,
+    "uncertainty_score": 4.650008201599121,
+    "source_video": "pexels_videos_3687 (1080p) (1)"
+  },
+  {
+    "image": "images/pexels_videos_3687 (1080p) (1)_frame_000145.jpg",
+    "label": "labels/pexels_videos_3687 (1080p) (1)_frame_000145.txt",
+    "frame_index": 145,
+    "uncertainty_score": 4.648285388946533,
+    "source_video": "pexels_videos_3687 (1080p) (1)"
+  },
+  {
+    "image": "images/pexels_videos_3687 (1080p) (1)_frame_000135.jpg",
+    "label": "labels/pexels_videos_3687 (1080p) (1)_frame_000135.txt",
+    "frame_index": 135,
+    "uncertainty_score": 4.647274494171143,
+    "source_video": "pexels_videos_3687 (1080p) (1)"
+  },
+  {
+    "image": "images/pexels_videos_3687 (1080p) (1)_frame_000050.jpg",
+    "label": "labels/pexels_videos_3687 (1080p) (1)_frame_000050.txt",
+    "frame_index": 50,
+    "uncertainty_score": 4.642612457275391,
+    "source_video": "pexels_videos_3687 (1080p) (1)"
+  },
+  {
+    "image": "images/pexels_videos_3687 (1080p) (1)_frame_000055.jpg",
+    "label": "labels/pexels_videos_3687 (1080p) (1)_frame_000055.txt",
+    "frame_index": 55,
+    "uncertainty_score": 4.641929626464844,
+    "source_video": "pexels_videos_3687 (1080p) (1)"
+  },
+  {
+    "image": "images/pexels_videos_3687 (1080p) (1)_frame_000120.jpg",
+    "label": "labels/pexels_videos_3687 (1080p) (1)_frame_000120.txt",
+    "frame_index": 120,
+    "uncertainty_score": 4.630263328552246,
+    "source_video": "pexels_videos_3687 (1080p) (1)"
+  },
+  {
+    "image": "images/pexels_videos_3687 (1080p) (1)_frame_000160.jpg",
+    "label": "labels/pexels_videos_3687 (1080p) (1)_frame_000160.txt",
+    "frame_index": 160,
+    "uncertainty_score": 4.623064994812012,
+    "source_video": "pexels_videos_3687 (1080p) (1)"
+  },
+  {
+    "image": "images/pexels_videos_3687 (1080p) (1)_frame_000060.jpg",
+    "label": "labels/pexels_videos_3687 (1080p) (1)_frame_000060.txt",
+    "frame_index": 60,
+    "uncertainty_score": 4.620097637176514,
+    "source_video": "pexels_videos_3687 (1080p) (1)"
+  },
+  {
+    "image": "images/pexels_videos_3687 (1080p) (1)_frame_000030.jpg",
+    "label": "labels/pexels_videos_3687 (1080p) (1)_frame_000030.txt",
+    "frame_index": 30,
+    "uncertainty_score": 4.6180243492126465,
+    "source_video": "pexels_videos_3687 (1080p) (1)"
+  },
+  {
+    "image": "images/pexels_videos_3687 (1080p) (1)_frame_000020.jpg",
+    "label": "labels/pexels_videos_3687 (1080p) (1)_frame_000020.txt",
+    "frame_index": 20,
+    "uncertainty_score": 4.6071953773498535,
+    "source_video": "pexels_videos_3687 (1080p) (1)"
+  },
+  {
+    "image": "images/pexels_videos_3687 (1080p) (1)_frame_000085.jpg",
+    "label": "labels/pexels_videos_3687 (1080p) (1)_frame_000085.txt",
+    "frame_index": 85,
+    "uncertainty_score": 4.595780849456787,
+    "source_video": "pexels_videos_3687 (1080p) (1)"
+  },
+  {
+    "image": "images/pexels_videos_3687 (1080p) (1)_frame_000025.jpg",
+    "label": "labels/pexels_videos_3687 (1080p) (1)_frame_000025.txt",
+    "frame_index": 25,
+    "uncertainty_score": 4.588611125946045,
+    "source_video": "pexels_videos_3687 (1080p) (1)"
+  },
+  {
+    "image": "images/pexels_videos_3687 (1080p) (1)_frame_000165.jpg",
+    "label": "labels/pexels_videos_3687 (1080p) (1)_frame_000165.txt",
+    "frame_index": 165,
+    "uncertainty_score": 4.57346773147583,
+    "source_video": "pexels_videos_3687 (1080p) (1)"
+  },
+  {
+    "image": "images/pexels_videos_3687 (1080p) (1)_frame_000065.jpg",
+    "label": "labels/pexels_videos_3687 (1080p) (1)_frame_000065.txt",
+    "frame_index": 65,
+    "uncertainty_score": 4.546638488769531,
+    "source_video": "pexels_videos_3687 (1080p) (1)"
+  },
+  {
+    "image": "images/pexels_videos_3687 (1080p) (1)_frame_000035.jpg",
+    "label": "labels/pexels_videos_3687 (1080p) (1)_frame_000035.txt",
+    "frame_index": 35,
+    "uncertainty_score": 4.487395286560059,
+    "source_video": "pexels_videos_3687 (1080p) (1)"
+  },
+  {
+    "image": "images/pexels_videos_3687 (1080p) (1)_frame_000045.jpg",
+    "label": "labels/pexels_videos_3687 (1080p) (1)_frame_000045.txt",
+    "frame_index": 45,
+    "uncertainty_score": 4.45773458480835,
+    "source_video": "pexels_videos_3687 (1080p) (1)"
+  }
+]

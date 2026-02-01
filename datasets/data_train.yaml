@@ -1,0 +1,7 @@
+names:
+- person
+nc: 1
+path: /home/ryzen/Videos/ml/Real-Time-Crowd-Analysis-for-Resource-Management-Using-YOLOv8/datasets
+test: test/images
+train: train/images
+val: valid/images

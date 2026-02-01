@@ -8,7 +8,7 @@ import tkinter as tk
 from tkinter import filedialog
 from PIL import Image, ImageTk
 
-model = YOLO(r'C:\Users\gaura\PycharmProjects\DroneBasedCrowdAnalysis\runs\detect\train\weights\best.pt')
+model = YOLO(r'Real-Time-Crowd-Analysis-for-Resource-Management-Using-YOLOv8/runs/detect/train/weights/best.pt')
 
 cap = cv2.VideoCapture(1)
 

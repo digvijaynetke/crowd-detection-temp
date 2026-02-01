@@ -1,0 +1,352 @@
+[
+  {
+    "image": "images/pexels-timo-volz-5544073 (1080p)_frame_000140.jpg",
+    "label": "labels/pexels-timo-volz-5544073 (1080p)_frame_000140.txt",
+    "frame_index": 140,
+    "uncertainty_score": 4.615663528442383,
+    "source_video": "pexels-timo-volz-5544073 (1080p)"
+  },
+  {
+    "image": "images/pexels-timo-volz-5544073 (1080p)_frame_000115.jpg",
+    "label": "labels/pexels-timo-volz-5544073 (1080p)_frame_000115.txt",
+    "frame_index": 115,
+    "uncertainty_score": 4.575606346130371,
+    "source_video": "pexels-timo-volz-5544073 (1080p)"
+  },
+  {
+    "image": "images/pexels-timo-volz-5544073 (1080p)_frame_000220.jpg",
+    "label": "labels/pexels-timo-volz-5544073 (1080p)_frame_000220.txt",
+    "frame_index": 220,
+    "uncertainty_score": 4.481208801269531,
+    "source_video": "pexels-timo-volz-5544073 (1080p)"
+  },
+  {
+    "image": "images/pexels-timo-volz-5544073 (1080p)_frame_000270.jpg",
+    "label": "labels/pexels-timo-volz-5544073 (1080p)_frame_000270.txt",
+    "frame_index": 270,
+    "uncertainty_score": 4.470970153808594,
+    "source_video": "pexels-timo-volz-5544073 (1080p)"
+  },
+  {
+    "image": "images/pexels-timo-volz-5544073 (1080p)_frame_000145.jpg",
+    "label": "labels/pexels-timo-volz-5544073 (1080p)_frame_000145.txt",
+    "frame_index": 145,
+    "uncertainty_score": 4.461400985717773,
+    "source_video": "pexels-timo-volz-5544073 (1080p)"
+  },
+  {
+    "image": "images/pexels-timo-volz-5544073 (1080p)_frame_000120.jpg",
+    "label": "labels/pexels-timo-volz-5544073 (1080p)_frame_000120.txt",
+    "frame_index": 120,
+    "uncertainty_score": 4.4613776206970215,
+    "source_video": "pexels-timo-volz-5544073 (1080p)"
+  },
+  {
+    "image": "images/pexels-timo-volz-5544073 (1080p)_frame_000150.jpg",
+    "label": "labels/pexels-timo-volz-5544073 (1080p)_frame_000150.txt",
+    "frame_index": 150,
+    "uncertainty_score": 4.432467460632324,
+    "source_video": "pexels-timo-volz-5544073 (1080p)"
+  },
+  {
+    "image": "images/pexels-timo-volz-5544073 (1080p)_frame_000290.jpg",
+    "label": "labels/pexels-timo-volz-5544073 (1080p)_frame_000290.txt",
+    "frame_index": 290,
+    "uncertainty_score": 4.431755542755127,
+    "source_video": "pexels-timo-volz-5544073 (1080p)"
+  },
+  {
+    "image": "images/pexels-timo-volz-5544073 (1080p)_frame_000215.jpg",
+    "label": "labels/pexels-timo-volz-5544073 (1080p)_frame_000215.txt",
+    "frame_index": 215,
+    "uncertainty_score": 4.4107232093811035,
+    "source_video": "pexels-timo-volz-5544073 (1080p)"
+  },
+  {
+    "image": "images/pexels-timo-volz-5544073 (1080p)_frame_000280.jpg",
+    "label": "labels/pexels-timo-volz-5544073 (1080p)_frame_000280.txt",
+    "frame_index": 280,
+    "uncertainty_score": 4.40756893157959,
+    "source_video": "pexels-timo-volz-5544073 (1080p)"
+  },
+  {
+    "image": "images/pexels-timo-volz-5544073 (1080p)_frame_000135.jpg",
+    "label": "labels/pexels-timo-volz-5544073 (1080p)_frame_000135.txt",
+    "frame_index": 135,
+    "uncertainty_score": 4.403777122497559,
+    "source_video": "pexels-timo-volz-5544073 (1080p)"
+  },
+  {
+    "image": "images/pexels-timo-volz-5544073 (1080p)_frame_000300.jpg",
+    "label": "labels/pexels-timo-volz-5544073 (1080p)_frame_000300.txt",
+    "frame_index": 300,
+    "uncertainty_score": 4.402285099029541,
+    "source_video": "pexels-timo-volz-5544073 (1080p)"
+  },
+  {
+    "image": "images/pexels-timo-volz-5544073 (1080p)_frame_000155.jpg",
+    "label": "labels/pexels-timo-volz-5544073 (1080p)_frame_000155.txt",
+    "frame_index": 155,
+    "uncertainty_score": 4.396507263183594,
+    "source_video": "pexels-timo-volz-5544073 (1080p)"
+  },
+  {
+    "image": "images/pexels-timo-volz-5544073 (1080p)_frame_000190.jpg",
+    "label": "labels/pexels-timo-volz-5544073 (1080p)_frame_000190.txt",
+    "frame_index": 190,
+    "uncertainty_score": 4.394864082336426,
+    "source_video": "pexels-timo-volz-5544073 (1080p)"
+  },
+  {
+    "image": "images/pexels-timo-volz-5544073 (1080p)_frame_000160.jpg",
+    "label": "labels/pexels-timo-volz-5544073 (1080p)_frame_000160.txt",
+    "frame_index": 160,
+    "uncertainty_score": 4.393255233764648,
+    "source_video": "pexels-timo-volz-5544073 (1080p)"
+  },
+  {
+    "image": "images/pexels-timo-volz-5544073 (1080p)_frame_000110.jpg",
+    "label": "labels/pexels-timo-volz-5544073 (1080p)_frame_000110.txt",
+    "frame_index": 110,
+    "uncertainty_score": 4.381068229675293,
+    "source_video": "pexels-timo-volz-5544073 (1080p)"
+  },
+  {
+    "image": "images/pexels-timo-volz-5544073 (1080p)_frame_000185.jpg",
+    "label": "labels/pexels-timo-volz-5544073 (1080p)_frame_000185.txt",
+    "frame_index": 185,
+    "uncertainty_score": 4.379374027252197,
+    "source_video": "pexels-timo-volz-5544073 (1080p)"
+  },
+  {
+    "image": "images/pexels-timo-volz-5544073 (1080p)_frame_000170.jpg",
+    "label": "labels/pexels-timo-volz-5544073 (1080p)_frame_000170.txt",
+    "frame_index": 170,
+    "uncertainty_score": 4.378896713256836,
+    "source_video": "pexels-timo-volz-5544073 (1080p)"
+  },
+  {
+    "image": "images/pexels-timo-volz-5544073 (1080p)_frame_000180.jpg",
+    "label": "labels/pexels-timo-volz-5544073 (1080p)_frame_000180.txt",
+    "frame_index": 180,
+    "uncertainty_score": 4.371510028839111,
+    "source_video": "pexels-timo-volz-5544073 (1080p)"
+  },
+  {
+    "image": "images/pexels-timo-volz-5544073 (1080p)_frame_000260.jpg",
+    "label": "labels/pexels-timo-volz-5544073 (1080p)_frame_000260.txt",
+    "frame_index": 260,
+    "uncertainty_score": 4.370138168334961,
+    "source_video": "pexels-timo-volz-5544073 (1080p)"
+  },
+  {
+    "image": "images/pexels-timo-volz-5544073 (1080p)_frame_000240.jpg",
+    "label": "labels/pexels-timo-volz-5544073 (1080p)_frame_000240.txt",
+    "frame_index": 240,
+    "uncertainty_score": 4.367921829223633,
+    "source_video": "pexels-timo-volz-5544073 (1080p)"
+  },
+  {
+    "image": "images/pexels-timo-volz-5544073 (1080p)_frame_000250.jpg",
+    "label": "labels/pexels-timo-volz-5544073 (1080p)_frame_000250.txt",
+    "frame_index": 250,
+    "uncertainty_score": 4.367595195770264,
+    "source_video": "pexels-timo-volz-5544073 (1080p)"
+  },
+  {
+    "image": "images/pexels-timo-volz-5544073 (1080p)_frame_000195.jpg",
+    "label": "labels/pexels-timo-volz-5544073 (1080p)_frame_000195.txt",
+    "frame_index": 195,
+    "uncertainty_score": 4.363588809967041,
+    "source_video": "pexels-timo-volz-5544073 (1080p)"
+  },
+  {
+    "image": "images/pexels-timo-volz-5544073 (1080p)_frame_000210.jpg",
+    "label": "labels/pexels-timo-volz-5544073 (1080p)_frame_000210.txt",
+    "frame_index": 210,
+    "uncertainty_score": 4.359357833862305,
+    "source_video": "pexels-timo-volz-5544073 (1080p)"
+  },
+  {
+    "image": "images/pexels-timo-volz-5544073 (1080p)_frame_000130.jpg",
+    "label": "labels/pexels-timo-volz-5544073 (1080p)_frame_000130.txt",
+    "frame_index": 130,
+    "uncertainty_score": 4.3565754890441895,
+    "source_video": "pexels-timo-volz-5544073 (1080p)"
+  },
+  {
+    "image": "images/pexels-timo-volz-5544073 (1080p)_frame_000295.jpg",
+    "label": "labels/pexels-timo-volz-5544073 (1080p)_frame_000295.txt",
+    "frame_index": 295,
+    "uncertainty_score": 4.351462364196777,
+    "source_video": "pexels-timo-volz-5544073 (1080p)"
+  },
+  {
+    "image": "images/pexels-timo-volz-5544073 (1080p)_frame_000265.jpg",
+    "label": "labels/pexels-timo-volz-5544073 (1080p)_frame_000265.txt",
+    "frame_index": 265,
+    "uncertainty_score": 4.347386837005615,
+    "source_video": "pexels-timo-volz-5544073 (1080p)"
+  },
+  {
+    "image": "images/pexels-timo-volz-5544073 (1080p)_frame_000165.jpg",
+    "label": "labels/pexels-timo-volz-5544073 (1080p)_frame_000165.txt",
+    "frame_index": 165,
+    "uncertainty_score": 4.331816673278809,
+    "source_video": "pexels-timo-volz-5544073 (1080p)"
+  },
+  {
+    "image": "images/pexels-timo-volz-5544073 (1080p)_frame_000105.jpg",
+    "label": "labels/pexels-timo-volz-5544073 (1080p)_frame_000105.txt",
+    "frame_index": 105,
+    "uncertainty_score": 4.319798469543457,
+    "source_video": "pexels-timo-volz-5544073 (1080p)"
+  },
+  {
+    "image": "images/pexels-timo-volz-5544073 (1080p)_frame_000200.jpg",
+    "label": "labels/pexels-timo-volz-5544073 (1080p)_frame_000200.txt",
+    "frame_index": 200,
+    "uncertainty_score": 4.307391166687012,
+    "source_video": "pexels-timo-volz-5544073 (1080p)"
+  },
+  {
+    "image": "images/pexels-timo-volz-5544073 (1080p)_frame_000285.jpg",
+    "label": "labels/pexels-timo-volz-5544073 (1080p)_frame_000285.txt",
+    "frame_index": 285,
+    "uncertainty_score": 4.2979207038879395,
+    "source_video": "pexels-timo-volz-5544073 (1080p)"
+  },
+  {
+    "image": "images/pexels-timo-volz-5544073 (1080p)_frame_000085.jpg",
+    "label": "labels/pexels-timo-volz-5544073 (1080p)_frame_000085.txt",
+    "frame_index": 85,
+    "uncertainty_score": 4.275698661804199,
+    "source_video": "pexels-timo-volz-5544073 (1080p)"
+  },
+  {
+    "image": "images/pexels-timo-volz-5544073 (1080p)_frame_000225.jpg",
+    "label": "labels/pexels-timo-volz-5544073 (1080p)_frame_000225.txt",
+    "frame_index": 225,
+    "uncertainty_score": 4.266209602355957,
+    "source_video": "pexels-timo-volz-5544073 (1080p)"
+  },
+  {
+    "image": "images/pexels-timo-volz-5544073 (1080p)_frame_000275.jpg",
+    "label": "labels/pexels-timo-volz-5544073 (1080p)_frame_000275.txt",
+    "frame_index": 275,
+    "uncertainty_score": 4.247800827026367,
+    "source_video": "pexels-timo-volz-5544073 (1080p)"
+  },
+  {
+    "image": "images/pexels-timo-volz-5544073 (1080p)_frame_000045.jpg",
+    "label": "labels/pexels-timo-volz-5544073 (1080p)_frame_000045.txt",
+    "frame_index": 45,
+    "uncertainty_score": 4.203971862792969,
+    "source_video": "pexels-timo-volz-5544073 (1080p)"
+  },
+  {
+    "image": "images/pexels-timo-volz-5544073 (1080p)_frame_000125.jpg",
+    "label": "labels/pexels-timo-volz-5544073 (1080p)_frame_000125.txt",
+    "frame_index": 125,
+    "uncertainty_score": 4.17831563949585,
+    "source_video": "pexels-timo-volz-5544073 (1080p)"
+  },
+  {
+    "image": "images/pexels-timo-volz-5544073 (1080p)_frame_000255.jpg",
+    "label": "labels/pexels-timo-volz-5544073 (1080p)_frame_000255.txt",
+    "frame_index": 255,
+    "uncertainty_score": 4.156660556793213,
+    "source_video": "pexels-timo-volz-5544073 (1080p)"
+  },
+  {
+    "image": "images/pexels-timo-volz-5544073 (1080p)_frame_000100.jpg",
+    "label": "labels/pexels-timo-volz-5544073 (1080p)_frame_000100.txt",
+    "frame_index": 100,
+    "uncertainty_score": 4.150601863861084,
+    "source_video": "pexels-timo-volz-5544073 (1080p)"
+  },
+  {
+    "image": "images/pexels-timo-volz-5544073 (1080p)_frame_000205.jpg",
+    "label": "labels/pexels-timo-volz-5544073 (1080p)_frame_000205.txt",
+    "frame_index": 205,
+    "uncertainty_score": 4.139806747436523,
+    "source_video": "pexels-timo-volz-5544073 (1080p)"
+  },
+  {
+    "image": "images/pexels-timo-volz-5544073 (1080p)_frame_000245.jpg",
+    "label": "labels/pexels-timo-volz-5544073 (1080p)_frame_000245.txt",
+    "frame_index": 245,
+    "uncertainty_score": 4.116520881652832,
+    "source_video": "pexels-timo-volz-5544073 (1080p)"
+  },
+  {
+    "image": "images/pexels-timo-volz-5544073 (1080p)_frame_000175.jpg",
+    "label": "labels/pexels-timo-volz-5544073 (1080p)_frame_000175.txt",
+    "frame_index": 175,
+    "uncertainty_score": 4.114341735839844,
+    "source_video": "pexels-timo-volz-5544073 (1080p)"
+  },
+  {
+    "image": "images/pexels-timo-volz-5544073 (1080p)_frame_000315.jpg",
+    "label": "labels/pexels-timo-volz-5544073 (1080p)_frame_000315.txt",
+    "frame_index": 315,
+    "uncertainty_score": 4.098337173461914,
+    "source_video": "pexels-timo-volz-5544073 (1080p)"
+  },
+  {
+    "image": "images/pexels-timo-volz-5544073 (1080p)_frame_000040.jpg",
+    "label": "labels/pexels-timo-volz-5544073 (1080p)_frame_000040.txt",
+    "frame_index": 40,
+    "uncertainty_score": 4.095459938049316,
+    "source_video": "pexels-timo-volz-5544073 (1080p)"
+  },
+  {
+    "image": "images/pexels-timo-volz-5544073 (1080p)_frame_000235.jpg",
+    "label": "labels/pexels-timo-volz-5544073 (1080p)_frame_000235.txt",
+    "frame_index": 235,
+    "uncertainty_score": 4.064661979675293,
+    "source_video": "pexels-timo-volz-5544073 (1080p)"
+  },
+  {
+    "image": "images/pexels-timo-volz-5544073 (1080p)_frame_000035.jpg",
+    "label": "labels/pexels-timo-volz-5544073 (1080p)_frame_000035.txt",
+    "frame_index": 35,
+    "uncertainty_score": 4.061835289001465,
+    "source_video": "pexels-timo-volz-5544073 (1080p)"
+  },
+  {
+    "image": "images/pexels-timo-volz-5544073 (1080p)_frame_000055.jpg",
+    "label": "labels/pexels-timo-volz-5544073 (1080p)_frame_000055.txt",
+    "frame_index": 55,
+    "uncertainty_score": 4.055196285247803,
+    "source_video": "pexels-timo-volz-5544073 (1080p)"
+  },
+  {
+    "image": "images/pexels-timo-volz-5544073 (1080p)_frame_000025.jpg",
+    "label": "labels/pexels-timo-volz-5544073 (1080p)_frame_000025.txt",
+    "frame_index": 25,
+    "uncertainty_score": 4.047390937805176,
+    "source_video": "pexels-timo-volz-5544073 (1080p)"
+  },
+  {
+    "image": "images/pexels-timo-volz-5544073 (1080p)_frame_000050.jpg",
+    "label": "labels/pexels-timo-volz-5544073 (1080p)_frame_000050.txt",
+    "frame_index": 50,
+    "uncertainty_score": 4.045864582061768,
+    "source_video": "pexels-timo-volz-5544073 (1080p)"
+  },
+  {
+    "image": "images/pexels-timo-volz-5544073 (1080p)_frame_000080.jpg",
+    "label": "labels/pexels-timo-volz-5544073 (1080p)_frame_000080.txt",
+    "frame_index": 80,
+    "uncertainty_score": 4.0212082862854,
+    "source_video": "pexels-timo-volz-5544073 (1080p)"
+  },
+  {
+    "image": "images/pexels-timo-volz-5544073 (1080p)_frame_000305.jpg",
+    "label": "labels/pexels-timo-volz-5544073 (1080p)_frame_000305.txt",
+    "frame_index": 305,
+    "uncertainty_score": 4.018089294433594,
+    "source_video": "pexels-timo-volz-5544073 (1080p)"
+  }
+]
